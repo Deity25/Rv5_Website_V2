@@ -1,3 +1,4 @@
+// @copyright to Gaurishankar Vhadle Creator Of Project and File.
 /* Rights belong to Rv5 owner - @Gaurishankar Vhale */
 'use strict';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
